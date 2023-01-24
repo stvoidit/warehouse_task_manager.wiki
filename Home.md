@@ -1,1 +1,1 @@
-Welcome to the warehouse_task_manager wiki!
+1. [Описание файла конфигурации](https://github.com/stvoidit/warehouse_task_manager/wiki/%D0%A4%D0%B0%D0%B9%D0%BB-%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D1%86%D0%B8%D0%B8)
