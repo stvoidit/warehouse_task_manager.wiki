@@ -74,7 +74,7 @@ server {
 	listen           80;
 	server_name www.mysite.space mysite.space; # если уже есть домен
 	location / {
-		pproxy_pass http://$server_addr:5530;
+		proxy_pass http://$server_addr:5530;
 		proxy_set_header Host $host;
 		proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
 		proxy_set_header X-Real-IP $remote_addr;
